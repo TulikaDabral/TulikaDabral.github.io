@@ -8,6 +8,7 @@
   <meta name="keywords" content="Tulika Dabral, Software Engineering Intern, Full-Stack Developer, React, Node.js, Python, PyTorch, Computer Vision, Explainable AI, AWS Certified, Dehradun" />
   <meta property="og:title" content="Tulika Dabral | Software Engineering Intern" />
   <meta property="og:description" content="Full-Stack Developer & Computer Vision Intern | React, Node.js, Python, PyTorch, AWS Certified." />
+  <meta property="og:url" content="https://tulikadabral.github.io/" />
   <meta property="og:type" content="website" />
 
   <!-- Structured Data for Search Engines & Automated Parsers -->
@@ -16,6 +17,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Tulika Dabral",
+    "url": "https://tulikadabral.github.io/",
     "jobTitle": "Software Engineering Intern",
     "email": "mailto:tulikadabral26@gmail.com",
     "telephone": "+91-7900357014",
@@ -113,7 +115,7 @@
       background: linear-gradient(90deg, #60a5fa, transparent);
     }
 
-    /* Clean 1-Page ATS Print Styling */
+    /* Clean 1-Page ATS Print Styling matching your PDF */
     @media print {
       body * {
         visibility: hidden !important;
@@ -156,7 +158,7 @@
         <a href="#achievements" class="nav-link hover:text-blue-400">Certifications</a>
         <a href="#contact" class="nav-link hover:text-blue-400">Contact</a>
         <button onclick="openResumeModal()" class="bg-blue-600/20 hover:bg-blue-600 text-blue-300 hover:text-white border border-blue-500/40 px-4 py-1.5 rounded-full text-xs font-semibold transition flex items-center gap-1.5">
-          <i class="fas fa-file-lines"></i> ATS Resume
+          <i class="fas fa-file-lines"></i> Resume
         </button>
       </div>
 
@@ -176,7 +178,7 @@
       <a href="#achievements" class="block hover:text-blue-400 mobile-nav-link">Certifications</a>
       <a href="#contact" class="block hover:text-blue-400 mobile-nav-link">Contact</a>
       <button onclick="openResumeModal()" class="w-full mt-2 bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg font-medium transition">
-        <i class="fas fa-file-lines mr-1"></i> View / Print ATS Resume
+        <i class="fas fa-file-lines mr-1"></i> View / Print Resume
       </button>
     </div>
   </header>
@@ -213,7 +215,7 @@
               View Projects <i class="fas fa-arrow-right text-sm"></i>
             </a>
             <button onclick="openResumeModal()" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-blue-500 text-slate-200 px-7 py-3 rounded-full font-medium transition flex items-center gap-2">
-              <i class="fas fa-file-pdf text-blue-400"></i> ATS Resume
+              <i class="fas fa-file-pdf text-blue-400"></i> View Resume
             </button>
             <a href="#contact" class="border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white px-7 py-3 rounded-full font-medium transition">
               Contact Me
@@ -256,38 +258,19 @@
           </div>
         </div>
 
-        <!-- Right Visual Card -->
+        <!-- Clean TD Monogram Emblem -->
         <div class="hidden md:flex md:col-span-5 justify-center">
-          <div class="relative w-full max-w-sm bg-slate-900/90 border border-slate-800 rounded-3xl p-7 shadow-2xl">
-            <div class="flex items-center justify-between mb-6">
-              <div class="flex gap-2">
-                <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
-                <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
-                <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
-              </div>
-              <span class="font-mono-code text-xs text-slate-500">profile.json</span>
-            </div>
-
-            <div class="flex items-center gap-4 mb-6">
-              <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500/20 to-purple-500/20 border border-slate-700 flex items-center justify-center">
-                <span class="text-2xl font-bold gradient-text">TD</span>
-              </div>
-              <div>
-                <h3 class="font-bold text-white text-lg">Tulika Dabral</h3>
-                <p class="text-xs text-blue-400">B.Tech CSE • GEHU Dehradun</p>
+          <div class="relative">
+            <div class="w-72 h-72 rounded-full bg-gradient-to-br from-blue-500/20 via-purple-500/15 to-pink-500/20 border border-slate-700/80 flex items-center justify-center shadow-2xl shadow-blue-950/50">
+              <div class="w-56 h-56 rounded-full bg-slate-900 border border-slate-700/90 flex flex-col items-center justify-center">
+                <span class="text-6xl font-extrabold gradient-text tracking-tight">TD</span>
+                <span class="text-xs text-slate-400 mt-2 tracking-widest uppercase">SWE • AI/ML</span>
               </div>
             </div>
-
-            <pre class="font-mono-code text-xs text-slate-300 bg-slate-950/90 border border-slate-800 rounded-xl p-4 overflow-x-auto leading-relaxed"><code>{
-  "role": "SWE Intern",
-  "internships": [
-    "GEU (CV &amp; XAI)",
-    "Cynoteck (Web Dev)"
-  ],
-  "coreStack": ["React", "Node.js", "Python", "PyTorch", "Java"],
-  "certifications": ["AWS CCP", "ServiceNow", "NPTEL"],
-  "status": "Available"
-}</code></pre>
+            <div class="absolute -bottom-3 -right-3 bg-slate-900 border border-slate-700 px-4 py-2 rounded-xl text-sm shadow-lg flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              <span class="text-slate-200 font-medium">Open to Work</span>
+            </div>
           </div>
         </div>
       </div>
@@ -832,11 +815,11 @@
     </div>
   </div>
 
-  <!-- ATS Resume Preview & Print Modal -->
+  <!-- Resume Modal (Matches your exact PDF resume layout & sections) -->
   <div id="resumeModal" class="hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-sm overflow-y-auto p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
     <div class="max-w-4xl mx-auto">
       <div class="flex justify-between items-center mb-4 no-print">
-        <h3 id="resumeModalTitle" class="text-white font-semibold text-lg">ATS-Optimized Resume Preview</h3>
+        <h3 id="resumeModalTitle" class="text-white font-semibold text-lg">Resume Preview</h3>
         <div class="flex gap-3">
           <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium px-4 py-2 rounded-lg transition flex items-center gap-2">
             <i class="fas fa-print"></i> Print / Save as PDF
@@ -847,25 +830,30 @@
         </div>
       </div>
 
-      <!-- Printable Single-Column ATS Resume -->
-      <div id="atsResumePrintable" class="bg-white text-slate-900 rounded-xl p-8 sm:p-10 shadow-2xl text-[12.5px] leading-snug" style="font-family: Georgia, 'Times New Roman', serif;">
-        <div class="text-center border-b border-slate-300 pb-3 mb-3">
-          <h1 class="text-2xl font-bold tracking-tight text-black">Tulika Dabral</h1>
-          <p class="text-[11.5px] text-slate-800 mt-1">
-            Dehradun, Uttarakhand &nbsp;|&nbsp; tulikadabral26@gmail.com &nbsp;|&nbsp; +91 79003 57014 &nbsp;|&nbsp;
-            <a href="https://www.linkedin.com/in/tulika-dabral" class="text-blue-800 underline">LinkedIn</a> &nbsp;|&nbsp;
-            <a href="https://github.com/TulikaDabral" class="text-blue-800 underline">GitHub</a>
+      <!-- Printable Single-Column Resume (Exact PDF Layout) -->
+      <div id="atsResumePrintable" class="bg-white text-black rounded-xl p-8 sm:p-10 shadow-2xl text-[12.5px] leading-[1.35]" style="font-family: Georgia, 'Times New Roman', serif;">
+        <div class="text-center mb-3">
+          <h1 class="text-[28px] font-bold tracking-tight text-black leading-tight">Tulika Dabral</h1>
+          <p class="text-[11.5px] text-black mt-1">
+            Dehradun, Uttarakhand &nbsp;/&nbsp; <a href="mailto:tulikadabral26@gmail.com" class="hover:underline">tulikadabral26@gmail.com</a> &nbsp;/&nbsp; +91 79003 57014
+          </p>
+          <p class="text-[11.5px] text-blue-700 mt-0.5">
+            <a href="https://tulikadabral.github.io/" target="_blank" rel="noopener noreferrer" class="hover:underline">Portfolio</a>
+            <span class="text-black mx-1">/</span>
+            <a href="https://www.linkedin.com/in/tulika-dabral" target="_blank" rel="noopener noreferrer" class="hover:underline">LinkedIn</a>
+            <span class="text-black mx-1">/</span>
+            <a href="https://github.com/TulikaDabral" target="_blank" rel="noopener noreferrer" class="hover:underline">GitHub</a>
           </p>
         </div>
 
         <!-- Education -->
         <div class="mb-3">
-          <h2 class="text-xs font-bold uppercase tracking-wider border-b border-black pb-0.5 mb-1.5">Education</h2>
-          <div class="flex justify-between font-bold text-[12px]">
-            <span>Graphic Era Hill University, Dehradun</span>
-            <span>CGPA: 8.31 / 10</span>
+          <h2 class="text-[13px] font-bold border-b border-black pb-0.5 mb-1.5">Education</h2>
+          <div class="flex justify-between text-[12px]">
+            <span class="font-bold">Graphic Era Hill University, Dehradun</span>
+            <span class="font-bold">CGPA: 8.31 / 10</span>
           </div>
-          <div class="flex justify-between italic text-[11.5px] text-slate-800">
+          <div class="flex justify-between italic text-[11.5px]">
             <span>B.Tech in Computer Science and Engineering</span>
             <span>Aug 2023 – Jun 2027</span>
           </div>
@@ -873,102 +861,126 @@
 
         <!-- Skills -->
         <div class="mb-3">
-          <h2 class="text-xs font-bold uppercase tracking-wider border-b border-black pb-0.5 mb-1.5">Technical Skills</h2>
-          <p><strong>Languages:</strong> C++, Python, Java, JavaScript, PHP, C, SQL, HTML5, CSS3</p>
-          <p><strong>Frameworks &amp; Libraries:</strong> React, Next.js, Node.js, Express.js, Flask, Vite, Socket.IO, PyTorch, Pandas</p>
-          <p><strong>Databases &amp; Cloud:</strong> MySQL, PostgreSQL, Firebase, AWS (Certified Cloud Practitioner), Docker</p>
-          <p><strong>AI / ML &amp; Tools:</strong> Computer Vision, Explainable AI (Grad-CAM, LIME, SHAP), Generative AI, Git, GitHub, AJAX, UI/UX</p>
-          <p><strong>CS Fundamentals:</strong> Data Structures &amp; Algorithms, DBMS, Operating Systems, OOP, Cybersecurity, Network Security</p>
+          <h2 class="text-[13px] font-bold border-b border-black pb-0.5 mb-1.5">Skills</h2>
+          <div class="grid grid-cols-[170px_1fr] gap-y-0.5 text-[11.8px]">
+            <span class="font-bold">Languages</span>
+            <span>C++, Python, Java, JavaScript, PHP, HTML, CSS</span>
+            <span class="font-bold">Frameworks &amp; Libraries</span>
+            <span>React, Vite, Node.js, Express.js, Flask, PyTorch, Pandas</span>
+            <span class="font-bold">Databases</span>
+            <span>MySQL, PostgreSQL</span>
+            <span class="font-bold">Tools</span>
+            <span>Docker, Git, GitHub, Firebase, AJAX, UI/UX</span>
+            <span class="font-bold">CS Fundamentals</span>
+            <span>Data Structures &amp; Algorithms, DBMS, Operating Systems, OOP, Cybersecurity</span>
+          </div>
         </div>
 
         <!-- Experience -->
         <div class="mb-3">
-          <h2 class="text-xs font-bold uppercase tracking-wider border-b border-black pb-0.5 mb-1.5">Experience</h2>
+          <h2 class="text-[13px] font-bold border-b border-black pb-0.5 mb-1.5">Experience</h2>
 
           <div class="mb-2.5">
-            <div class="flex justify-between">
-              <span><strong>Image Processing &amp; Computer Vision Intern</strong> | Graphic Era Deemed to be University</span>
+            <div class="flex justify-between items-baseline">
+              <span><strong>Image Processing &amp; Computer Vision Intern</strong> / Graphic Era Deemed to be University</span>
+              <span class="italic text-[11px]">Python • PyTorch • Grad-CAM • LIME • SHAP</span>
+            </div>
+            <div class="flex justify-between text-[11.5px]">
+              <span><strong>Explainable AI for Skin Disease Diagnosis</strong> / Dept. of CSE</span>
               <span class="italic">Jun 2026 – Jul 2026</span>
             </div>
-            <p class="italic text-[11.5px] text-slate-800">Explainable AI (XAI) Skin Disease Diagnosis • Python, PyTorch, Grad-CAM, LIME, SHAP</p>
-            <ul class="list-disc pl-5 mt-0.5 space-y-0.5">
-              <li>Led development of a 6-week explainable deep learning framework on the ISIC 2019 skin lesion dataset; co-authored a faculty-supervised research paper.</li>
-              <li>Trained and benchmarked EfficientNet-B3, ResNet-50, and Vision Transformer (ViT) models, integrating Grad-CAM, LIME, and SHAP interpretability pipelines.</li>
-              <li>Built a human-in-the-loop review interface for dermatologist validation and evaluated fairness across Fitzpatrick skin tone groups.</li>
+            <ul class="list-[circle] pl-5 mt-0.5 space-y-0.5 text-[11.8px]">
+              <li>Led the development phase of a 6-week internship building an explainable deep learning framework on the ISIC 2019 skin lesion dataset; co-authored a faculty-supervised research paper.</li>
+              <li>Trained and compared EfficientNet-B3, ResNet-50, and Vision Transformer architectures, integrating a Grad-CAM, LIME, and SHAP interpretability pipeline.</li>
+              <li>Built a human-in-the-loop review interface for dermatologist validation and evaluated model fairness across Fitzpatrick skin tone groups.</li>
             </ul>
           </div>
 
           <div>
-            <div class="flex justify-between">
-              <span><strong>Web Development Intern</strong> | Cynoteck</span>
-              <span class="italic">PawHome • pawhome-afc8c.web.app</span>
+            <div class="flex justify-between items-baseline">
+              <span><strong>Web Development Intern</strong> / Cynoteck</span>
+              <span class="italic text-[11px]">Vite • JavaScript • Firebase</span>
             </div>
-            <p class="italic text-[11.5px] text-slate-800">Pet Supplies &amp; Adoption Platform • JavaScript, Vite, Firebase, HTML5, CSS3</p>
-            <ul class="list-disc pl-5 mt-0.5 space-y-0.5">
-              <li>Built a responsive e-commerce and adoption platform with product catalog, wishlist, cart, and an Adopt &amp; Rescue section.</li>
-              <li>Implemented user authentication, profile, and logout flows with consistent UI across desktop and mobile viewports.</li>
-              <li>Optimized production builds with Vite and deployed on Firebase Hosting for reliable global delivery.</li>
+            <div class="text-[11.5px]">
+              <strong>PawHome</strong> — Pet Supplies &amp; Adoption Platform /
+              <a href="https://pawhome-afc8c.web.app/" target="_blank" rel="noopener noreferrer" class="text-blue-700 font-bold hover:underline">pawhome-afc8c.web.app</a>
+            </div>
+            <ul class="list-[circle] pl-5 mt-0.5 space-y-0.5 text-[11.8px]">
+              <li>Built a responsive pet supplies and adoption platform with a shop, wishlist, cart, and a dedicated Adopt &amp; Rescue section.</li>
+              <li>Implemented user account flows with profile and logout, and designed a consistent UI across desktop and mobile.</li>
+              <li>Optimized the production build with Vite and deployed the site on Firebase Hosting for fast, reliable global delivery.</li>
             </ul>
           </div>
         </div>
 
         <!-- Projects -->
         <div class="mb-3">
-          <h2 class="text-xs font-bold uppercase tracking-wider border-b border-black pb-0.5 mb-1.5">Projects</h2>
+          <h2 class="text-[13px] font-bold border-b border-black pb-0.5 mb-1.5">Projects</h2>
 
           <div class="mb-2">
-            <div class="flex justify-between">
-              <span><strong>SkillSwap</strong> — Skill Exchange Platform | <em>PHP, MySQL, JavaScript, AJAX</em></span>
-              <span class="italic">2026</span>
+            <div class="flex justify-between items-baseline">
+              <span><strong>SkillSwap</strong> — Skill Exchange Platform (2026)</span>
+              <span class="italic text-[11px]">PHP • MySQL • JavaScript • AJAX</span>
             </div>
-            <ul class="list-disc pl-5 mt-0.5 space-y-0.5">
-              <li>Built a peer skill-exchange platform with secure session-based authentication backed by a relational MySQL database.</li>
-              <li>Implemented near real-time chat via AJAX polling, auto-accept workflows, notification center, and drag-and-drop file uploads.</li>
+            <ul class="list-[circle] pl-5 mt-0.5 space-y-0.5 text-[11.8px]">
+              <li>Built a skill-exchange platform with secure session-based authentication and a relational MySQL database.</li>
+              <li>Implemented near real-time chat using AJAX polling, plus an auto-accept workflow for repeat swap requests.</li>
+              <li>Added a notification center and drag-and-drop file uploads for sharing skill resources.</li>
             </ul>
           </div>
 
           <div class="mb-2">
-            <div class="flex justify-between">
-              <span><strong>DataScript Compiler</strong> — Custom DSL for CSV Processing | <em>Python, Flask, Pandas, JavaScript</em></span>
-              <span class="italic">2026</span>
+            <div class="flex justify-between items-baseline">
+              <span><strong>Travel &amp; Tourism Guide</strong> — Dehradun Trip Planner (2025)</span>
+              <span class="italic text-[11px]">Python • CustomTkinter • Folium</span>
             </div>
-            <ul class="list-disc pl-5 mt-0.5 space-y-0.5">
-              <li>Designed a custom DSL and full compiler pipeline (lexer, parser, executor) for CSV filtering, sorting, renaming, and column deletion.</li>
-              <li>Integrated a Flask and Pandas backend with a responsive web frontend that exports transformed datasets as new CSV files.</li>
+            <ul class="list-[circle] pl-5 mt-0.5 space-y-0.5 text-[11.8px]">
+              <li>Built a desktop travel-planning app for Dehradun with a custom Binary Search Tree for rating-based place lookup.</li>
+              <li>Implemented A* search to compute shortest-path routes between destinations.</li>
+              <li>Added an interactive Folium map that visualizes optimized routes with step-by-step markers.</li>
             </ul>
           </div>
 
           <div class="mb-2">
-            <div class="flex justify-between">
-              <span><strong>Interactive Travel &amp; Tourism Guide</strong> — Dehradun Trip Planner | <em>Python, CustomTkinter, Folium</em></span>
-              <span class="italic">2025</span>
+            <div class="flex justify-between items-baseline">
+              <span><strong>DataScript Compiler</strong> — Custom DSL for CSV Processing (2026)</span>
+              <span class="italic text-[11px]">Python • Flask • Pandas • JavaScript</span>
             </div>
-            <ul class="list-disc pl-5 mt-0.5 space-y-0.5">
-              <li>Built a desktop trip planner using a custom Binary Search Tree for rating-based lookup and A* search for shortest-path routing.</li>
-              <li>Integrated interactive Folium route maps with step-by-step markers, weather, parking prediction, and multilingual voice translation.</li>
+            <ul class="list-[circle] pl-5 mt-0.5 space-y-0.5 text-[11.8px]">
+              <li>Designed a custom domain-specific language that lets users upload CSV files and process data without writing complex code.</li>
+              <li>Implemented the core compiler pipeline: lexer, parser, and executor.</li>
+              <li>Integrated a Flask and Pandas backend with a responsive web frontend that exports results as a new CSV.</li>
             </ul>
           </div>
 
           <div>
-            <div class="flex justify-between">
-              <span><strong>Ethical Hacking &amp; Vulnerability Assessment Tool</strong> | <em>Java SE, Java Swing, ExecutorService</em></span>
-              <span class="italic">2025</span>
+            <div class="flex justify-between items-baseline">
+              <span><strong>Ethical Hacking &amp; Vulnerability Assessment Tool</strong> (2025)</span>
+              <span class="italic text-[11px]">Java SE • Java Swing • ExecutorService</span>
             </div>
-            <ul class="list-disc pl-5 mt-0.5 space-y-0.5">
+            <ul class="list-[circle] pl-5 mt-0.5 space-y-0.5 text-[11.8px]">
               <li>Developed a multithreaded web penetration testing tool detecting SQL Injection, XSS, and Directory Brute-Force vulnerabilities.</li>
-              <li>Accelerated scanning via Java ExecutorService parallel execution and added a Swing GUI with automated HTML report generation.</li>
+              <li>Reduced scan time via parallel task execution and built a Swing GUI with automated HTML report generation.</li>
             </ul>
           </div>
         </div>
 
-        <!-- Certifications & Achievements -->
+        <!-- Certifications -->
+        <div class="mb-3">
+          <h2 class="text-[13px] font-bold border-b border-black pb-0.5 mb-1.5">Certifications</h2>
+          <ul class="list-[circle] pl-5 space-y-0.5 text-[11.8px]">
+            <li><strong>AWS Certified Cloud Practitioner</strong> (Amazon Web Services)</li>
+            <li><strong>ServiceNow Virtual Internship:</strong> Administration &amp; Agentic AI (ServiceNow University, AICTE &amp; Smartbridge)</li>
+            <li><strong>NPTEL:</strong> Google Cloud Computing Foundation; Foundation of Cloud IoT Edge ML</li>
+            <li><strong>Hack-o-holic 4.0</strong></li>
+          </ul>
+        </div>
+
+        <!-- Achievements -->
         <div>
-          <h2 class="text-xs font-bold uppercase tracking-wider border-b border-black pb-0.5 mb-1.5">Certifications &amp; Achievements</h2>
-          <ul class="list-disc pl-5 space-y-0.5">
-            <li><strong>AWS Certified Cloud Practitioner</strong> (Amazon Web Services); <strong>Machine Learning Certification</strong>.</li>
-            <li><strong>ServiceNow Virtual Internship</strong> (ServiceNow University, AICTE &amp; Smartbridge — Administration &amp; Agentic AI).</li>
-            <li><strong>NPTEL Certifications:</strong> Google Cloud Computing Foundation; Foundation of Cloud IoT Edge ML.</li>
-            <li><strong>DSA &amp; Hackathons:</strong> Solved <strong>200+ algorithmic problems</strong> on LeetCode &amp; GeeksforGeeks; <strong>Hack-a-Holic 4.0</strong> (Bonfire Hub).</li>
+          <h2 class="text-[13px] font-bold border-b border-black pb-0.5 mb-1.5">Achievements</h2>
+          <ul class="list-[circle] pl-5 space-y-0.5 text-[11.8px]">
+            <li>Solved <strong>200 algorithmic problems</strong> on LeetCode and GeeksforGeeks, focusing on Arrays, Linked Lists, and Dynamic Programming.</li>
           </ul>
         </div>
       </div>
